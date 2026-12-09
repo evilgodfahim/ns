@@ -5,7 +5,7 @@
     <link>https://www.newscientist.com/issues/current/</link>
     <description>Latest articles from New Scientist magazine current issue</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 08 Dec 2026 17:44:09 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 20:01:34 GMT</lastBuildDate>
     <generator>NewScientist RSS Scraper v3.0</generator>
     <ns0:link href="https://YOUR_USERNAME.github.io/newscientist-rss-scraper/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
@@ -14,285 +14,330 @@
       <link>https://www.newscientist.com</link>
     </image>
     <item>
-      <title>We’ve long sought a way to control genes. We may have finally found it</title>
-      <link>https://www.newscientist.com/article/2601671-weve-long-sought-a-way-to-control-genes-we-may-have-finally-found-it/</link>
-      <guid isPermaLink="true">https://www.newscientist.com/article/2601671-weve-long-sought-a-way-to-control-genes-we-may-have-finally-found-it/</guid>
-      <pubDate>Tue, 08 Dec 2026 17:44:09 GMT</pubDate>
-      <category>Health</category>
-      <description>Category: Health | Type: News</description>
-      <enclosure url="https://www.newscientist.com/wp-content/uploads/2026/12/SEI_322532080.jpg?w=245&amp;h=184&amp;crop=1" type="image/jpeg"/>
-      <ns1:content url="https://www.newscientist.com/wp-content/uploads/2026/12/SEI_322532080.jpg?w=245&amp;h=184&amp;crop=1" medium="image"/>
-      <ns1:thumbnail url="https://www.newscientist.com/wp-content/uploads/2026/12/SEI_322532080.jpg?w=245&amp;h=184&amp;crop=1"/>
-    </item>
-    <item>
-      <title>The most enduring mysteries of human evolution and how we’ll crack them</title>
-      <link>https://www.newscientist.com/article/2599859-the-most-enduring-mysteries-of-human-evolution-and-how-well-crack-them/</link>
-      <guid isPermaLink="true">https://www.newscientist.com/article/2599859-the-most-enduring-mysteries-of-human-evolution-and-how-well-crack-them/</guid>
-      <pubDate>Tue, 08 Dec 2026 17:44:09 GMT</pubDate>
-      <category>Humans</category>
-      <description>Category: Humans | Type: Features</description>
-      <enclosure url="https://www.newscientist.com/wp-content/uploads/2026/11/SEI_322537968.jpg?w=245&amp;h=184&amp;crop=1" type="image/jpeg"/>
-      <ns1:content url="https://www.newscientist.com/wp-content/uploads/2026/11/SEI_322537968.jpg?w=245&amp;h=184&amp;crop=1" medium="image"/>
-      <ns1:thumbnail url="https://www.newscientist.com/wp-content/uploads/2026/11/SEI_322537968.jpg?w=245&amp;h=184&amp;crop=1"/>
-    </item>
-    <item>
-      <title>‘We could goose it up to Mach 6’: The race to shoot cargo into space with cannons</title>
-      <link>https://www.newscientist.com/article/2598899-we-could-goose-it-up-to-mach-6-the-race-to-shoot-cargo-into-space-with-cannons/</link>
-      <guid isPermaLink="true">https://www.newscientist.com/article/2598899-we-could-goose-it-up-to-mach-6-the-race-to-shoot-cargo-into-space-with-cannons/</guid>
-      <pubDate>Tue, 08 Dec 2026 17:44:09 GMT</pubDate>
-      <category>Space</category>
-      <description>Category: Space | Type: Features</description>
-      <enclosure url="https://www.newscientist.com/wp-content/uploads/2026/11/SEI_321132812.jpg?w=245&amp;h=184&amp;crop=1" type="image/jpeg"/>
-      <ns1:content url="https://www.newscientist.com/wp-content/uploads/2026/11/SEI_321132812.jpg?w=245&amp;h=184&amp;crop=1" medium="image"/>
-      <ns1:thumbnail url="https://www.newscientist.com/wp-content/uploads/2026/11/SEI_321132812.jpg?w=245&amp;h=184&amp;crop=1"/>
-    </item>
-    <item>
-      <title>We could finally reverse hair loss thanks to a better understanding of follicles</title>
-      <link>https://www.newscientist.com/article/2599737-understanding-how-hair-grows-could-help-us-finally-reverse-balding/</link>
-      <guid isPermaLink="true">https://www.newscientist.com/article/2599737-understanding-how-hair-grows-could-help-us-finally-reverse-balding/</guid>
-      <pubDate>Tue, 08 Dec 2026 17:44:09 GMT</pubDate>
-      <category>Health</category>
-      <description>Category: Health | Type: Features</description>
-      <enclosure url="https://www.newscientist.com/wp-content/uploads/2026/11/SEI_321138937.jpg?w=245&amp;h=184&amp;crop=1" type="image/jpeg"/>
-      <ns1:content url="https://www.newscientist.com/wp-content/uploads/2026/11/SEI_321138937.jpg?w=245&amp;h=184&amp;crop=1" medium="image"/>
-      <ns1:thumbnail url="https://www.newscientist.com/wp-content/uploads/2026/11/SEI_321138937.jpg?w=245&amp;h=184&amp;crop=1"/>
-    </item>
-    <item>
-      <title>CRISPR is now being used to control genes, not just edit them</title>
-      <link>https://www.newscientist.com/article/2601111-crispr-is-now-being-used-to-control-genes-instead-of-editing-them/</link>
-      <guid isPermaLink="true">https://www.newscientist.com/article/2601111-crispr-is-now-being-used-to-control-genes-instead-of-editing-them/</guid>
-      <pubDate>Tue, 08 Dec 2026 17:44:09 GMT</pubDate>
-      <category>Health</category>
-      <description>Category: Health | Type: News | CRISPR-based treatments that work by turning genes on or off are being tested in trials, and could be even more powerful than conventional gene editing</description>
-      <enclosure url="https://www.newscientist.com/wp-content/uploads/2026/11/SEI_322188779.jpg?crop=7px%2C0px%2C1200px%2C900px&amp;resize=1024%2C768" type="image/jpeg"/>
-      <ns1:content url="https://www.newscientist.com/wp-content/uploads/2026/11/SEI_322188779.jpg?crop=7px%2C0px%2C1200px%2C900px&amp;resize=1024%2C768" medium="image"/>
-      <ns1:thumbnail url="https://www.newscientist.com/wp-content/uploads/2026/11/SEI_322188779.jpg?crop=7px%2C0px%2C1200px%2C900px&amp;resize=1024%2C768"/>
-    </item>
-    <item>
-      <title>Basic income trial in Peru aims to prove rainforest protection merits</title>
-      <link>https://www.newscientist.com/article/2600784-new-basic-income-trial-in-peru-aims-to-prove-rainforest-protection-merits/</link>
-      <guid isPermaLink="true">https://www.newscientist.com/article/2600784-new-basic-income-trial-in-peru-aims-to-prove-rainforest-protection-merits/</guid>
-      <pubDate>Tue, 08 Dec 2026 17:44:09 GMT</pubDate>
-      <category>Environment</category>
-      <description>Category: Environment | Type: News</description>
-    </item>
-    <item>
-      <title>OpenAI discovers efficiency limit for multiplying large sets of numbers</title>
-      <link>https://www.newscientist.com/article/2600728-openai-discovers-efficiency-limit-for-multiplying-large-sets-of-numbers/</link>
-      <guid isPermaLink="true">https://www.newscientist.com/article/2600728-openai-discovers-efficiency-limit-for-multiplying-large-sets-of-numbers/</guid>
-      <pubDate>Tue, 08 Dec 2026 17:44:09 GMT</pubDate>
-      <category>Mathematics</category>
-      <description>Category: Mathematics | Type: News</description>
-    </item>
-    <item>
-      <title>Vagus nerve stimulation slows growth and spread of pancreatic cancer</title>
-      <link>https://www.newscientist.com/article/2601187-vagus-nerve-stimulation-slows-growth-and-spread-of-pancreatic-cancer/</link>
-      <guid isPermaLink="true">https://www.newscientist.com/article/2601187-vagus-nerve-stimulation-slows-growth-and-spread-of-pancreatic-cancer/</guid>
-      <pubDate>Tue, 08 Dec 2026 17:44:09 GMT</pubDate>
-      <category>Health</category>
-      <description>Category: Health | Type: News</description>
-    </item>
-    <item>
-      <title>Particles not seen before have been observed in a quantum simulator</title>
-      <link>https://www.newscientist.com/article/2600979-particles-not-seen-before-have-been-observed-in-a-quantum-simulator/</link>
-      <guid isPermaLink="true">https://www.newscientist.com/article/2600979-particles-not-seen-before-have-been-observed-in-a-quantum-simulator/</guid>
-      <pubDate>Tue, 08 Dec 2026 17:44:09 GMT</pubDate>
-      <category>Physics</category>
-      <description>Category: Physics | Type: News</description>
-    </item>
-    <item>
-      <title>AI is forcing researchers to confront the possibility of artificial minds</title>
-      <link>https://www.newscientist.com/article/2600589-ai-is-forcing-researchers-to-confront-the-possibility-of-artificial-minds/</link>
-      <guid isPermaLink="true">https://www.newscientist.com/article/2600589-ai-is-forcing-researchers-to-confront-the-possibility-of-artificial-minds/</guid>
-      <pubDate>Tue, 08 Dec 2026 17:44:09 GMT</pubDate>
+      <title>AI companies aren’t to blame for the issues with encryption</title>
+      <link>https://www.newscientist.com/article/2603105-ai-companies-arent-to-blame-for-the-issues-with-encryption/</link>
+      <guid isPermaLink="true">https://www.newscientist.com/article/2603105-ai-companies-arent-to-blame-for-the-issues-with-encryption/</guid>
+      <pubDate>Wed, 09 Dec 2026 20:01:34 GMT</pubDate>
       <category>Technology</category>
       <description>Category: Technology | Type: News</description>
+      <enclosure url="https://www.newscientist.com/wp-content/uploads/2026/12/SEI_323412808.jpg?crop=187px%2C0px%2C2237px%2C1680px&amp;resize=1920%2C1440" type="image/jpeg"/>
+      <ns1:content url="https://www.newscientist.com/wp-content/uploads/2026/12/SEI_323412808.jpg?crop=187px%2C0px%2C2237px%2C1680px&amp;resize=1920%2C1440" medium="image"/>
+      <ns1:thumbnail url="https://www.newscientist.com/wp-content/uploads/2026/12/SEI_323412808.jpg?crop=187px%2C0px%2C2237px%2C1680px&amp;resize=1920%2C1440"/>
     </item>
     <item>
-      <title>We could keep CO2 locked up by pumping fizzy water underground</title>
-      <link>https://www.newscientist.com/article/2601110-we-could-keep-co2-locked-up-by-pumping-fizzy-water-underground/</link>
-      <guid isPermaLink="true">https://www.newscientist.com/article/2601110-we-could-keep-co2-locked-up-by-pumping-fizzy-water-underground/</guid>
-      <pubDate>Tue, 08 Dec 2026 17:44:09 GMT</pubDate>
-      <category>Environment</category>
-      <description>Category: Environment | Type: News</description>
+      <title>We can now hack cells’ secret control panel to fight disease in a whole new way</title>
+      <link>https://www.newscientist.com/article/2601219-we-can-now-hack-cells-secret-control-panel-to-fight-disease-in-a-whole-new-way/</link>
+      <guid isPermaLink="true">https://www.newscientist.com/article/2601219-we-can-now-hack-cells-secret-control-panel-to-fight-disease-in-a-whole-new-way/</guid>
+      <pubDate>Wed, 09 Dec 2026 20:01:34 GMT</pubDate>
+      <category>Health</category>
+      <description>Category: Health | Type: Features</description>
+      <enclosure url="https://www.newscientist.com/wp-content/uploads/2026/12/SEI_322779802.jpg?w=245&amp;h=184&amp;crop=1" type="image/jpeg"/>
+      <ns1:content url="https://www.newscientist.com/wp-content/uploads/2026/12/SEI_322779802.jpg?w=245&amp;h=184&amp;crop=1" medium="image"/>
+      <ns1:thumbnail url="https://www.newscientist.com/wp-content/uploads/2026/12/SEI_322779802.jpg?w=245&amp;h=184&amp;crop=1"/>
     </item>
     <item>
-      <title>Toddlers form complex memories but may then lose access to them</title>
-      <link>https://www.newscientist.com/article/2600418-toddlers-form-complex-memories-but-may-then-lose-access-to-them/</link>
-      <guid isPermaLink="true">https://www.newscientist.com/article/2600418-toddlers-form-complex-memories-but-may-then-lose-access-to-them/</guid>
-      <pubDate>Tue, 08 Dec 2026 17:44:09 GMT</pubDate>
-      <category>Mind</category>
-      <description>Category: Mind | Type: News</description>
+      <title>Five mysteries of the deep Earth – and how we’re digging up answers</title>
+      <link>https://www.newscientist.com/article/2599968-five-mysteries-of-the-deep-earth-and-how-were-digging-up-answers/</link>
+      <guid isPermaLink="true">https://www.newscientist.com/article/2599968-five-mysteries-of-the-deep-earth-and-how-were-digging-up-answers/</guid>
+      <pubDate>Wed, 09 Dec 2026 20:01:34 GMT</pubDate>
+      <category>Earth</category>
+      <description>Category: Earth | Type: Features</description>
+      <enclosure url="https://www.newscientist.com/wp-content/uploads/2026/11/SEI_322103791.jpg?w=245&amp;h=184&amp;crop=1" type="image/jpeg"/>
+      <ns1:content url="https://www.newscientist.com/wp-content/uploads/2026/11/SEI_322103791.jpg?w=245&amp;h=184&amp;crop=1" medium="image"/>
+      <ns1:thumbnail url="https://www.newscientist.com/wp-content/uploads/2026/11/SEI_322103791.jpg?w=245&amp;h=184&amp;crop=1"/>
     </item>
     <item>
-      <title>An atom-sized black hole could force an entire star to explode</title>
-      <link>https://www.newscientist.com/article/2600427-an-atom-sized-black-hole-could-force-an-entire-star-to-explode/</link>
-      <guid isPermaLink="true">https://www.newscientist.com/article/2600427-an-atom-sized-black-hole-could-force-an-entire-star-to-explode/</guid>
-      <pubDate>Tue, 08 Dec 2026 17:44:09 GMT</pubDate>
-      <category>Space</category>
-      <description>Category: Space | Type: News</description>
+      <title>OpenAI solved a huge problem in computer science and didn’t say anything</title>
+      <link>https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/</link>
+      <guid isPermaLink="true">https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/</guid>
+      <pubDate>Wed, 09 Dec 2026 20:01:34 GMT</pubDate>
+      <category>Technology</category>
+      <description>Category: Technology | Type: News | An AI-generated mathematics paper published by OpenAI last week turns out to contain a solution to a much more difficult problem</description>
+      <enclosure url="https://www.newscientist.com/wp-content/uploads/2026/12/SEI_322939128.jpg?crop=0px%2C0px%2C1200px%2C900px&amp;resize=1024%2C768" type="image/jpeg"/>
+      <ns1:content url="https://www.newscientist.com/wp-content/uploads/2026/12/SEI_322939128.jpg?crop=0px%2C0px%2C1200px%2C900px&amp;resize=1024%2C768" medium="image"/>
+      <ns1:thumbnail url="https://www.newscientist.com/wp-content/uploads/2026/12/SEI_322939128.jpg?crop=0px%2C0px%2C1200px%2C900px&amp;resize=1024%2C768"/>
     </item>
     <item>
-      <title>Ancient human settlements boosted biomass of today’s Amazon rainforest</title>
-      <link>https://www.newscientist.com/article/2600302-ancient-human-settlements-boosted-biomass-of-todays-amazon-rainforest/</link>
-      <guid isPermaLink="true">https://www.newscientist.com/article/2600302-ancient-human-settlements-boosted-biomass-of-todays-amazon-rainforest/</guid>
-      <pubDate>Tue, 08 Dec 2026 17:44:09 GMT</pubDate>
+      <title>Oldest evidence of humans relocating animals found on remote island</title>
+      <link>https://www.newscientist.com/article/2601615-oldest-evidence-of-humans-relocating-animals-found-on-remote-island/</link>
+      <guid isPermaLink="true">https://www.newscientist.com/article/2601615-oldest-evidence-of-humans-relocating-animals-found-on-remote-island/</guid>
+      <pubDate>Wed, 09 Dec 2026 20:01:34 GMT</pubDate>
       <category>Humans</category>
       <description>Category: Humans | Type: News</description>
     </item>
     <item>
-      <title>The technology that could make government internet blackouts impossible</title>
-      <link>https://www.newscientist.com/article/2600040-the-technology-that-could-make-government-internet-blackouts-impossible/</link>
-      <guid isPermaLink="true">https://www.newscientist.com/article/2600040-the-technology-that-could-make-government-internet-blackouts-impossible/</guid>
-      <pubDate>Tue, 08 Dec 2026 17:44:09 GMT</pubDate>
+      <title>What are the different ways that AI could break encryption?</title>
+      <link>https://www.newscientist.com/article/2602143-what-are-the-different-ways-that-ai-could-break-encryption/</link>
+      <guid isPermaLink="true">https://www.newscientist.com/article/2602143-what-are-the-different-ways-that-ai-could-break-encryption/</guid>
+      <pubDate>Wed, 09 Dec 2026 20:01:34 GMT</pubDate>
       <category>Technology</category>
       <description>Category: Technology | Type: News</description>
     </item>
     <item>
-      <title>Severe eczema healed by novel immune-calming pill in clinical trial</title>
-      <link>https://www.newscientist.com/article/2600479-severe-eczema-healed-by-novel-immune-calming-pill-in-clinical-trial/</link>
-      <guid isPermaLink="true">https://www.newscientist.com/article/2600479-severe-eczema-healed-by-novel-immune-calming-pill-in-clinical-trial/</guid>
-      <pubDate>Tue, 08 Dec 2026 17:44:09 GMT</pubDate>
+      <title>UK security agency confirms there is a real threat to encryption</title>
+      <link>https://www.newscientist.com/article/2602346-uk-security-agency-confirms-there-is-a-real-threat-to-encryption/</link>
+      <guid isPermaLink="true">https://www.newscientist.com/article/2602346-uk-security-agency-confirms-there-is-a-real-threat-to-encryption/</guid>
+      <pubDate>Wed, 09 Dec 2026 20:01:34 GMT</pubDate>
+      <category>Technology</category>
+      <description>Category: Technology | Type: News</description>
+    </item>
+    <item>
+      <title>Is encryption in danger, and do we need to move fast to fix it?</title>
+      <link>https://www.newscientist.com/article/2602183-is-encryption-in-danger-and-do-we-need-to-move-fast-to-fix-it/</link>
+      <guid isPermaLink="true">https://www.newscientist.com/article/2602183-is-encryption-in-danger-and-do-we-need-to-move-fast-to-fix-it/</guid>
+      <pubDate>Wed, 09 Dec 2026 20:01:34 GMT</pubDate>
+      <category>Technology</category>
+      <description>Category: Technology | Type: News</description>
+    </item>
+    <item>
+      <title>AI threat to cryptography revealed as massively impractical</title>
+      <link>https://www.newscientist.com/article/2601605-ai-threat-to-cryptography-revealed-as-massively-impractical/</link>
+      <guid isPermaLink="true">https://www.newscientist.com/article/2601605-ai-threat-to-cryptography-revealed-as-massively-impractical/</guid>
+      <pubDate>Wed, 09 Dec 2026 20:01:34 GMT</pubDate>
+      <category>Technology</category>
+      <description>Category: Technology | Type: News</description>
+    </item>
+    <item>
+      <title>What is post-quantum cryptography and why does it matter?</title>
+      <link>https://www.newscientist.com/article/2602229-what-is-post-quantum-cryptography-and-why-does-it-matter/</link>
+      <guid isPermaLink="true">https://www.newscientist.com/article/2602229-what-is-post-quantum-cryptography-and-why-does-it-matter/</guid>
+      <pubDate>Wed, 09 Dec 2026 20:01:34 GMT</pubDate>
+      <category>Technology</category>
+      <description>Category: Technology | Type: News</description>
+    </item>
+    <item>
+      <title>Super El Niño will temporarily reduce the rate at which the planet is warming</title>
+      <link>https://www.newscientist.com/article/2602586-super-el-nino-will-reduce-the-rate-at-which-the-planet-is-warming/</link>
+      <guid isPermaLink="true">https://www.newscientist.com/article/2602586-super-el-nino-will-reduce-the-rate-at-which-the-planet-is-warming/</guid>
+      <pubDate>Wed, 09 Dec 2026 20:01:34 GMT</pubDate>
+      <category>Environment</category>
+      <description>Category: Environment | Type: News</description>
+    </item>
+    <item>
+      <title>Quantum and classical physics may not be that different, after all</title>
+      <link>https://www.newscientist.com/article/2602523-quantum-and-classical-physics-may-not-be-that-different-after-all/</link>
+      <guid isPermaLink="true">https://www.newscientist.com/article/2602523-quantum-and-classical-physics-may-not-be-that-different-after-all/</guid>
+      <pubDate>Wed, 09 Dec 2026 20:01:34 GMT</pubDate>
+      <category>Physics</category>
+      <description>Category: Physics | Type: News</description>
+    </item>
+    <item>
+      <title>Cooling the head may reduce inflammation and help treat depression</title>
+      <link>https://www.newscientist.com/article/2601512-cooling-the-head-may-reduce-inflammation-and-help-treat-depression/</link>
+      <guid isPermaLink="true">https://www.newscientist.com/article/2601512-cooling-the-head-may-reduce-inflammation-and-help-treat-depression/</guid>
+      <pubDate>Wed, 09 Dec 2026 20:01:34 GMT</pubDate>
+      <category>Mind</category>
+      <description>Category: Mind | Type: News</description>
+    </item>
+    <item>
+      <title>Our discarded batteries contain billions’ worth of critical materials</title>
+      <link>https://www.newscientist.com/article/2601975-our-discarded-batteries-contain-billions-worth-of-critical-materials/</link>
+      <guid isPermaLink="true">https://www.newscientist.com/article/2601975-our-discarded-batteries-contain-billions-worth-of-critical-materials/</guid>
+      <pubDate>Wed, 09 Dec 2026 20:01:34 GMT</pubDate>
+      <category>Environment</category>
+      <description>Category: Environment | Type: News</description>
+    </item>
+    <item>
+      <title>November was the first-ever month to breach 2°C warming benchmark</title>
+      <link>https://www.newscientist.com/article/2601517-november-was-the-first-ever-month-to-breach-2c-warming-benchmark/</link>
+      <guid isPermaLink="true">https://www.newscientist.com/article/2601517-november-was-the-first-ever-month-to-breach-2c-warming-benchmark/</guid>
+      <pubDate>Wed, 09 Dec 2026 20:01:34 GMT</pubDate>
+      <category>Environment</category>
+      <description>Category: Environment | Type: News</description>
+    </item>
+    <item>
+      <title>Your gut microbiome may be unique enough to single you out in a crowd</title>
+      <link>https://www.newscientist.com/article/2602609-your-gut-microbiome-may-be-unique-enough-to-single-you-out-in-a-crowd/</link>
+      <guid isPermaLink="true">https://www.newscientist.com/article/2602609-your-gut-microbiome-may-be-unique-enough-to-single-you-out-in-a-crowd/</guid>
+      <pubDate>Wed, 09 Dec 2026 20:01:34 GMT</pubDate>
       <category>Health</category>
       <description>Category: Health | Type: News</description>
     </item>
     <item>
-      <title>Seabird ‘spies’ could help spot ships that aren’t broadcasting their location</title>
-      <link>https://www.newscientist.com/article/2600830-seabird-spies-could-help-spot-ships-that-arent-broadcasting-their-location/</link>
-      <guid isPermaLink="true">https://www.newscientist.com/article/2600830-seabird-spies-could-help-spot-ships-that-arent-broadcasting-their-location/</guid>
-      <pubDate>Tue, 08 Dec 2026 17:44:09 GMT</pubDate>
-      <category>Life</category>
-      <description>Category: Life | Type: News</description>
+      <title>The Gaia space telescope has made an extraordinary map of our galaxy</title>
+      <link>https://www.newscientist.com/article/2601819-the-gaia-space-telescope-has-made-an-extraordinary-map-of-our-galaxy/</link>
+      <guid isPermaLink="true">https://www.newscientist.com/article/2601819-the-gaia-space-telescope-has-made-an-extraordinary-map-of-our-galaxy/</guid>
+      <pubDate>Wed, 09 Dec 2026 20:01:34 GMT</pubDate>
+      <category>Space</category>
+      <description>Category: Space | Type: News</description>
     </item>
     <item>
-      <title>Striking aerial shots show impact of mining the elements needed for green tech</title>
-      <link>https://www.newscientist.com/article/2601222-striking-aerial-shots-show-impact-of-mining-the-elements-needed-for-green-tech/</link>
-      <guid isPermaLink="true">https://www.newscientist.com/article/2601222-striking-aerial-shots-show-impact-of-mining-the-elements-needed-for-green-tech/</guid>
-      <pubDate>Tue, 08 Dec 2026 17:44:09 GMT</pubDate>
+      <title>Brain benefits of exercise could be transferred in a blood sample</title>
+      <link>https://www.newscientist.com/article/2602321-brain-benefits-of-exercise-could-be-transferred-in-a-blood-sample/</link>
+      <guid isPermaLink="true">https://www.newscientist.com/article/2602321-brain-benefits-of-exercise-could-be-transferred-in-a-blood-sample/</guid>
+      <pubDate>Wed, 09 Dec 2026 20:01:34 GMT</pubDate>
+      <category>Health</category>
+      <description>Category: Health | Type: News</description>
+    </item>
+    <item>
+      <title>Hydrogen planes could avoid contrails as well as CO2 emissions</title>
+      <link>https://www.newscientist.com/article/2602242-hydrogen-planes-could-avoid-contrails-as-well-as-co2-emissions/</link>
+      <guid isPermaLink="true">https://www.newscientist.com/article/2602242-hydrogen-planes-could-avoid-contrails-as-well-as-co2-emissions/</guid>
+      <pubDate>Wed, 09 Dec 2026 20:01:34 GMT</pubDate>
       <category>Environment</category>
-      <description>Category: Environment | Type: Regulars | Taken from photographer Tom Hegen's new book The Mineral Age, these images show how mining for metals such as cobalt and lithium, which are required for renewable technologies, is affecting the environment</description>
-      <enclosure url="https://www.newscientist.com/wp-content/uploads/2026/11/SEI_321879907.jpg?crop=0px%2C318px%2C1350px%2C1013px&amp;resize=1024%2C768" type="image/jpeg"/>
-      <ns1:content url="https://www.newscientist.com/wp-content/uploads/2026/11/SEI_321879907.jpg?crop=0px%2C318px%2C1350px%2C1013px&amp;resize=1024%2C768" medium="image"/>
-      <ns1:thumbnail url="https://www.newscientist.com/wp-content/uploads/2026/11/SEI_321879907.jpg?crop=0px%2C318px%2C1350px%2C1013px&amp;resize=1024%2C768"/>
+      <description>Category: Environment | Type: News</description>
     </item>
     <item>
-      <title>2026 was a bumper year for tech films. But which ones should you actually watch?</title>
-      <link>https://www.newscientist.com/article/2601223-2026-was-a-bumper-year-for-tech-films-but-which-ones-should-you-actually-watch/</link>
-      <guid isPermaLink="true">https://www.newscientist.com/article/2601223-2026-was-a-bumper-year-for-tech-films-but-which-ones-should-you-actually-watch/</guid>
-      <pubDate>Tue, 08 Dec 2026 17:44:09 GMT</pubDate>
+      <title>Penrose triangles turned to art in mesmerising mathematical exhibition</title>
+      <link>https://www.newscientist.com/article/2602550-penrose-triangles-turned-to-art-in-mesmerising-mathematical-exhibition/</link>
+      <guid isPermaLink="true">https://www.newscientist.com/article/2602550-penrose-triangles-turned-to-art-in-mesmerising-mathematical-exhibition/</guid>
+      <pubDate>Wed, 09 Dec 2026 20:01:34 GMT</pubDate>
+      <category>Mathematics</category>
+      <description>Category: Mathematics | Type: Regulars | From fractals to the maths of tiling, these stunning works, displayed at the Bridges 2026 Exhibition of Mathematical Art, Craft, and Design, show the beauty of maths</description>
+      <enclosure url="https://www.newscientist.com/wp-content/uploads/2026/12/SEI_322671604.jpg?crop=0px%2C305px%2C2520px%2C1890px&amp;resize=1920%2C1440" type="image/jpeg"/>
+      <ns1:content url="https://www.newscientist.com/wp-content/uploads/2026/12/SEI_322671604.jpg?crop=0px%2C305px%2C2520px%2C1890px&amp;resize=1920%2C1440" medium="image"/>
+      <ns1:thumbnail url="https://www.newscientist.com/wp-content/uploads/2026/12/SEI_322671604.jpg?crop=0px%2C305px%2C2520px%2C1890px&amp;resize=1920%2C1440"/>
+    </item>
+    <item>
+      <title>These illuminating books explore our misconceptions about biological sex</title>
+      <link>https://www.newscientist.com/article/2602780-these-illuminating-books-explore-our-misconceptions-about-biological-sex/</link>
+      <guid isPermaLink="true">https://www.newscientist.com/article/2602780-these-illuminating-books-explore-our-misconceptions-about-biological-sex/</guid>
+      <pubDate>Wed, 09 Dec 2026 20:01:34 GMT</pubDate>
       <category>Comment</category>
-      <description>Category: Comment | Type: Culture | From You Can See Everything to The Social Reckoning, it has been an unexpectedly tech-heavy year at the movies. But how many have anything novel to say about Silicon Valley, asks Bethan Ackerley</description>
-      <enclosure url="https://www.newscientist.com/wp-content/uploads/2026/11/SEI_321875744.jpg?crop=127px%2C0px%2C1200px%2C900px&amp;resize=1024%2C768" type="image/jpeg"/>
-      <ns1:content url="https://www.newscientist.com/wp-content/uploads/2026/11/SEI_321875744.jpg?crop=127px%2C0px%2C1200px%2C900px&amp;resize=1024%2C768" medium="image"/>
-      <ns1:thumbnail url="https://www.newscientist.com/wp-content/uploads/2026/11/SEI_321875744.jpg?crop=127px%2C0px%2C1200px%2C900px&amp;resize=1024%2C768"/>
+      <description>Category: Comment | Type: Culture | Just what does biology tell us about sex and gender? Karmela Padavic-Callaghan enjoys finding out in Ari Berkowitz’s The Binary Delusion and Ross Brooks’s Darwin and the Queer Origins of Life</description>
+      <enclosure url="https://www.newscientist.com/wp-content/uploads/2026/12/SEI_322667582.jpg?crop=129px%2C0px%2C2236px%2C1679px&amp;resize=1920%2C1440" type="image/jpeg"/>
+      <ns1:content url="https://www.newscientist.com/wp-content/uploads/2026/12/SEI_322667582.jpg?crop=129px%2C0px%2C2236px%2C1679px&amp;resize=1920%2C1440" medium="image"/>
+      <ns1:thumbnail url="https://www.newscientist.com/wp-content/uploads/2026/12/SEI_322667582.jpg?crop=129px%2C0px%2C2236px%2C1679px&amp;resize=1920%2C1440"/>
     </item>
     <item>
-      <title>What will AI’s powers of prediction do to our understanding of science?</title>
-      <link>https://www.newscientist.com/article/2601224-what-will-ais-powers-of-prediction-do-to-our-understanding-of-science/</link>
-      <guid isPermaLink="true">https://www.newscientist.com/article/2601224-what-will-ais-powers-of-prediction-do-to-our-understanding-of-science/</guid>
-      <pubDate>Tue, 08 Dec 2026 17:44:09 GMT</pubDate>
+      <title>Don’t miss this bleak but inspiring documentary about the dangers of PFAS</title>
+      <link>https://www.newscientist.com/article/2601056-dont-miss-this-bleak-but-inspiring-documentary-about-the-dangers-of-pfas/</link>
+      <guid isPermaLink="true">https://www.newscientist.com/article/2601056-dont-miss-this-bleak-but-inspiring-documentary-about-the-dangers-of-pfas/</guid>
+      <pubDate>Wed, 09 Dec 2026 20:01:34 GMT</pubDate>
       <category>Comment</category>
       <description>Category: Comment | Type: Culture</description>
     </item>
     <item>
-      <title>AI solved the hardest problem in maths – is there anything it can’t do?</title>
-      <link>https://www.newscientist.com/article/2600704-ai-solved-the-hardest-problem-in-maths-is-there-anything-it-cant-do/</link>
-      <guid isPermaLink="true">https://www.newscientist.com/article/2600704-ai-solved-the-hardest-problem-in-maths-is-there-anything-it-cant-do/</guid>
-      <pubDate>Tue, 08 Dec 2026 17:44:09 GMT</pubDate>
-      <category>Technology</category>
-      <description>Category: Technology | Type: Comment | The past year of solutions to long-standing open problems has shown AI is good at maths, but columnist Jacob Aron says that doesn’t mean it can tackle biology or climate change</description>
-      <enclosure url="https://www.newscientist.com/wp-content/uploads/2026/11/SEI_321988657.jpg?crop=68px%2C0px%2C1200px%2C900px&amp;resize=1024%2C768" type="image/jpeg"/>
-      <ns1:content url="https://www.newscientist.com/wp-content/uploads/2026/11/SEI_321988657.jpg?crop=68px%2C0px%2C1200px%2C900px&amp;resize=1024%2C768" medium="image"/>
-      <ns1:thumbnail url="https://www.newscientist.com/wp-content/uploads/2026/11/SEI_321988657.jpg?crop=68px%2C0px%2C1200px%2C900px&amp;resize=1024%2C768"/>
-    </item>
-    <item>
-      <title>Super El Niño is making the global omega-3 shortage much worse</title>
-      <link>https://www.newscientist.com/article/2600470-super-el-nino-is-making-the-global-omega-3-shortage-much-worse/</link>
-      <guid isPermaLink="true">https://www.newscientist.com/article/2600470-super-el-nino-is-making-the-global-omega-3-shortage-much-worse/</guid>
-      <pubDate>Tue, 08 Dec 2026 17:44:09 GMT</pubDate>
-      <category>Environment</category>
-      <description>Category: Environment | Type: Comment</description>
-    </item>
-    <item>
-      <title>The brain benefits of letting children do things on their own</title>
-      <link>https://www.newscientist.com/article/2600239-the-brain-benefits-of-letting-children-do-things-on-their-own/</link>
-      <guid isPermaLink="true">https://www.newscientist.com/article/2600239-the-brain-benefits-of-letting-children-do-things-on-their-own/</guid>
-      <pubDate>Tue, 08 Dec 2026 17:44:09 GMT</pubDate>
-      <category>Mind</category>
-      <description>Category: Mind | Type: Comment</description>
-    </item>
-    <item>
-      <title>Tom Gauld on a winter migration</title>
-      <link>https://www.newscientist.com/article/2601762-tom-gauld-on-a-winter-migration/</link>
-      <guid isPermaLink="true">https://www.newscientist.com/article/2601762-tom-gauld-on-a-winter-migration/</guid>
-      <pubDate>Tue, 08 Dec 2026 17:44:09 GMT</pubDate>
-      <category/>
-      <description>Category:  | Type: Regulars</description>
-    </item>
-    <item>
-      <title>Twisteddoodles on an unfortunate misunderstanding</title>
-      <link>https://www.newscientist.com/article/2601776-twisteddoodles-on-an-unfortunate-misunderstanding/</link>
-      <guid isPermaLink="true">https://www.newscientist.com/article/2601776-twisteddoodles-on-an-unfortunate-misunderstanding/</guid>
-      <pubDate>Tue, 08 Dec 2026 17:44:09 GMT</pubDate>
-      <category/>
-      <description>Category:  | Type: Regulars</description>
-    </item>
-    <item>
-      <title>We have a new Bond. Could his next mission be stopping the fridge hackers?</title>
-      <link>https://www.newscientist.com/article/2601652-we-have-a-new-bond-could-his-next-mission-be-stopping-the-fridge-hackers/</link>
-      <guid isPermaLink="true">https://www.newscientist.com/article/2601652-we-have-a-new-bond-could-his-next-mission-be-stopping-the-fridge-hackers/</guid>
-      <pubDate>Tue, 08 Dec 2026 17:44:09 GMT</pubDate>
+      <title>Blade Runner 2099 is the best science-fiction show of the year</title>
+      <link>https://www.newscientist.com/article/2602613-blade-runner-2099-is-the-best-science-fiction-show-of-the-year/</link>
+      <guid isPermaLink="true">https://www.newscientist.com/article/2602613-blade-runner-2099-is-the-best-science-fiction-show-of-the-year/</guid>
+      <pubDate>Wed, 09 Dec 2026 20:01:34 GMT</pubDate>
       <category>Comment</category>
-      <description>Category: Comment | After the news that Robert Pattinson will take up the 007 mantle, Feedback has some ideas for his first mission – including protecting the UK’s fridges from cyberattacks</description>
-      <enclosure url="https://www.newscientist.com/wp-content/uploads/2026/12/SEI_322678958.jpg?crop=99px%2C0px%2C1600px%2C1200px&amp;resize=1024%2C768" type="image/jpeg"/>
-      <ns1:content url="https://www.newscientist.com/wp-content/uploads/2026/12/SEI_322678958.jpg?crop=99px%2C0px%2C1600px%2C1200px&amp;resize=1024%2C768" medium="image"/>
-      <ns1:thumbnail url="https://www.newscientist.com/wp-content/uploads/2026/12/SEI_322678958.jpg?crop=99px%2C0px%2C1600px%2C1200px&amp;resize=1024%2C768"/>
+      <description>Category: Comment | Type: Culture</description>
+    </item>
+    <item>
+      <title>This is the strangest first-contact story you will ever read. It’s brilliant</title>
+      <link>https://www.newscientist.com/article/2603088-this-is-the-strangest-first-contact-story-you-will-ever-read-its-brilliant/</link>
+      <guid isPermaLink="true">https://www.newscientist.com/article/2603088-this-is-the-strangest-first-contact-story-you-will-ever-read-its-brilliant/</guid>
+      <pubDate>Wed, 09 Dec 2026 20:01:34 GMT</pubDate>
+      <category>Comment</category>
+      <description>Category: Comment | Type: Culture</description>
+    </item>
+    <item>
+      <title>We don’t need more wolves gene-edited to resemble a fantasy animal</title>
+      <link>https://www.newscientist.com/article/2602002-we-dont-need-more-wolves-gene-edited-to-resemble-a-fantasy-animal/</link>
+      <guid isPermaLink="true">https://www.newscientist.com/article/2602002-we-dont-need-more-wolves-gene-edited-to-resemble-a-fantasy-animal/</guid>
+      <pubDate>Wed, 09 Dec 2026 20:01:34 GMT</pubDate>
+      <category>Life</category>
+      <description>Category: Life | Type: Comment | The gene-edited wolf pups created by Colossal Biosciences are nothing to do with the real dire wolves that went extinct thousands of years ago, and aren't at all helpful for conservation, says Michael Le Page</description>
+      <enclosure url="https://www.newscientist.com/wp-content/uploads/2026/12/SEI_323407804.jpg?crop=68px%2C0px%2C1598px%2C1200px&amp;resize=1024%2C768" type="image/jpeg"/>
+      <ns1:content url="https://www.newscientist.com/wp-content/uploads/2026/12/SEI_323407804.jpg?crop=68px%2C0px%2C1598px%2C1200px&amp;resize=1024%2C768" medium="image"/>
+      <ns1:thumbnail url="https://www.newscientist.com/wp-content/uploads/2026/12/SEI_323407804.jpg?crop=68px%2C0px%2C1598px%2C1200px&amp;resize=1024%2C768"/>
+    </item>
+    <item>
+      <title>This spacecraft will fly past six asteroids and send a probe down to a seventh</title>
+      <link>https://www.newscientist.com/article/2600170-this-spacecraft-will-fly-past-six-asteroids-and-land-on-a-seventh/</link>
+      <guid isPermaLink="true">https://www.newscientist.com/article/2600170-this-spacecraft-will-fly-past-six-asteroids-and-land-on-a-seventh/</guid>
+      <pubDate>Wed, 09 Dec 2026 20:01:34 GMT</pubDate>
+      <category>Sponsored</category>
+      <description>Category: Sponsored | Type: Advertising</description>
+    </item>
+    <item>
+      <title>Hannah Fry: AI has solved the Riemann hypothesis. Is maths going to die?</title>
+      <link>https://www.newscientist.com/article/2601414-hannah-fry-ai-has-solved-the-riemann-hypothesis-is-maths-going-to-die/</link>
+      <guid isPermaLink="true">https://www.newscientist.com/article/2601414-hannah-fry-ai-has-solved-the-riemann-hypothesis-is-maths-going-to-die/</guid>
+      <pubDate>Wed, 09 Dec 2026 20:01:34 GMT</pubDate>
+      <category>Mathematics</category>
+      <description>Category: Mathematics | Type: Comment</description>
+    </item>
+    <item>
+      <title>Why women over the age of 40 should consider taking creatine</title>
+      <link>https://www.newscientist.com/article/2602149-why-women-over-the-age-of-40-should-consider-taking-creatine/</link>
+      <guid isPermaLink="true">https://www.newscientist.com/article/2602149-why-women-over-the-age-of-40-should-consider-taking-creatine/</guid>
+      <pubDate>Wed, 09 Dec 2026 20:01:34 GMT</pubDate>
+      <category>Health</category>
+      <description>Category: Health | Type: Comment</description>
+    </item>
+    <item>
+      <title>China and the US are racing to put astronauts on the moon – who will win?</title>
+      <link>https://www.newscientist.com/article/2602530-china-and-the-us-are-racing-to-put-astronauts-on-the-moon-who-will-win/</link>
+      <guid isPermaLink="true">https://www.newscientist.com/article/2602530-china-and-the-us-are-racing-to-put-astronauts-on-the-moon-who-will-win/</guid>
+      <pubDate>Wed, 09 Dec 2026 20:01:34 GMT</pubDate>
+      <category>Space</category>
+      <description>Category: Space | Type: Comment</description>
+    </item>
+    <item>
+      <title>Tom Gauld on a mysterious scientific gathering</title>
+      <link>https://www.newscientist.com/article/2603541-tom-gauld-on-a-mysterious-scientific-gathering/</link>
+      <guid isPermaLink="true">https://www.newscientist.com/article/2603541-tom-gauld-on-a-mysterious-scientific-gathering/</guid>
+      <pubDate>Wed, 09 Dec 2026 20:01:34 GMT</pubDate>
+      <category/>
+      <description>Category:  | Type: Cartoons</description>
+    </item>
+    <item>
+      <title>The Great Atom Debate has been raging since ancient Greece</title>
+      <link>https://www.newscientist.com/article/2601885-the-great-atom-debate-has-been-raging-since-ancient-greece/</link>
+      <guid isPermaLink="true">https://www.newscientist.com/article/2601885-the-great-atom-debate-has-been-raging-since-ancient-greece/</guid>
+      <pubDate>Wed, 09 Dec 2026 20:01:34 GMT</pubDate>
+      <category>Physics</category>
+      <description>Category: Physics | Type: Comment</description>
+    </item>
+    <item>
+      <title>Twisteddoodles on safety labels for gifts</title>
+      <link>https://www.newscientist.com/article/2603561-twisteddoodles-on-safety-labels-for-gifts/</link>
+      <guid isPermaLink="true">https://www.newscientist.com/article/2603561-twisteddoodles-on-safety-labels-for-gifts/</guid>
+      <pubDate>Wed, 09 Dec 2026 20:01:34 GMT</pubDate>
+      <category/>
+      <description>Category:  | Type: Cartoons</description>
+    </item>
+    <item>
+      <title>Is a cat-based warning system for earthquakes the future of seismology?</title>
+      <link>https://www.newscientist.com/article/2602790-feedback-1045/</link>
+      <guid isPermaLink="true">https://www.newscientist.com/article/2602790-feedback-1045/</guid>
+      <pubDate>Wed, 09 Dec 2026 20:01:34 GMT</pubDate>
+      <category>Comment</category>
+      <description>Category: Comment | Feedback is intrigued, but unconvinced, by a new video of a Scottish Fold cat apparently waking up just before an earthquake alert reaches its humans</description>
+      <enclosure url="https://www.newscientist.com/wp-content/uploads/2026/12/SEI_323522503.jpg?crop=0px%2C0px%2C2182px%2C1639px&amp;resize=1920%2C1440" type="image/jpeg"/>
+      <ns1:content url="https://www.newscientist.com/wp-content/uploads/2026/12/SEI_323522503.jpg?crop=0px%2C0px%2C2182px%2C1639px&amp;resize=1920%2C1440" medium="image"/>
+      <ns1:thumbnail url="https://www.newscientist.com/wp-content/uploads/2026/12/SEI_323522503.jpg?crop=0px%2C0px%2C2182px%2C1639px&amp;resize=1920%2C1440"/>
     </item>
     <item>
       <title>This Week’s Letters</title>
-      <link>https://www.newscientist.com/letters/3624-this-weeks-letters/</link>
-      <guid isPermaLink="true">https://www.newscientist.com/letters/3624-this-weeks-letters/</guid>
-      <pubDate>Tue, 08 Dec 2026 17:44:09 GMT</pubDate>
+      <link>https://www.newscientist.com/letters/3625-this-weeks-letters/</link>
+      <guid isPermaLink="true">https://www.newscientist.com/letters/3625-this-weeks-letters/</guid>
+      <pubDate>Wed, 09 Dec 2026 20:01:34 GMT</pubDate>
       <category/>
       <description>Category:  | Type: Letters</description>
     </item>
     <item>
-      <title>Would the total eradication of mosquitoes cause any specific or irreparable destruction to the ecosystem?</title>
-      <link>https://www.newscientist.com/article/2601229-would-the-total-eradication-of-mosquitoes-cause-any-specific-or-irreparable-destruction-to-the-ecosystem/</link>
-      <guid isPermaLink="true">https://www.newscientist.com/article/2601229-would-the-total-eradication-of-mosquitoes-cause-any-specific-or-irreparable-destruction-to-the-ecosystem/</guid>
-      <pubDate>Tue, 08 Dec 2026 17:44:09 GMT</pubDate>
+      <title>What is the advantage of eggs over live births?</title>
+      <link>https://www.newscientist.com/article/2602784-what-is-the-advantage-of-eggs-over-live-births/</link>
+      <guid isPermaLink="true">https://www.newscientist.com/article/2602784-what-is-the-advantage-of-eggs-over-live-births/</guid>
+      <pubDate>Wed, 09 Dec 2026 20:01:34 GMT</pubDate>
       <category/>
       <description>Category:  | Type: Last Word</description>
     </item>
     <item>
-      <title>Is the order of mathematical operations, given the acronym BODMAS, universal or does it break down in the quantum world?</title>
-      <link>https://www.newscientist.com/article/2601230-is-the-order-of-mathematical-operations-given-the-acronym-bodmas-universal-or-does-it-break-down-in-the-quantum-world/</link>
-      <guid isPermaLink="true">https://www.newscientist.com/article/2601230-is-the-order-of-mathematical-operations-given-the-acronym-bodmas-universal-or-does-it-break-down-in-the-quantum-world/</guid>
-      <pubDate>Tue, 08 Dec 2026 17:44:09 GMT</pubDate>
+      <title>Which senses are not experienced in dreams?</title>
+      <link>https://www.newscientist.com/article/2602785-which-senses-are-not-experienced-in-dreams/</link>
+      <guid isPermaLink="true">https://www.newscientist.com/article/2602785-which-senses-are-not-experienced-in-dreams/</guid>
+      <pubDate>Wed, 09 Dec 2026 20:01:34 GMT</pubDate>
       <category/>
       <description>Category:  | Type: Last Word</description>
     </item>
     <item>
-      <title>What is the world actually like, if what we see is just our brain’s interpretations? part 4</title>
-      <link>https://www.newscientist.com/article/2601231-what-is-the-world-actually-like-if-what-we-see-is-just-our-brains-interpretations-part-4/</link>
-      <guid isPermaLink="true">https://www.newscientist.com/article/2601231-what-is-the-world-actually-like-if-what-we-see-is-just-our-brains-interpretations-part-4/</guid>
-      <pubDate>Tue, 08 Dec 2026 17:44:09 GMT</pubDate>
-      <category/>
-      <description>Category:  | Type: Last Word</description>
-    </item>
-    <item>
-      <title>Why don’t dogs look up when a low-flying plane passes overhead? part 8</title>
-      <link>https://www.newscientist.com/article/2601232-why-dont-dogs-look-up-when-a-low-flying-plane-passes-overhead-part-8/</link>
-      <guid isPermaLink="true">https://www.newscientist.com/article/2601232-why-dont-dogs-look-up-when-a-low-flying-plane-passes-overhead-part-8/</guid>
-      <pubDate>Tue, 08 Dec 2026 17:44:09 GMT</pubDate>
+      <title>Why do we like images in black and white, but not other colour pairs? Part 2</title>
+      <link>https://www.newscientist.com/article/2602786-why-do-we-like-images-in-black-and-white-but-not-other-colour-pairs-part-2/</link>
+      <guid isPermaLink="true">https://www.newscientist.com/article/2602786-why-do-we-like-images-in-black-and-white-but-not-other-colour-pairs-part-2/</guid>
+      <pubDate>Wed, 09 Dec 2026 20:01:34 GMT</pubDate>
       <category/>
       <description>Category:  | Type: Last Word</description>
     </item>
     <item>
       <title>This week’s new questions</title>
-      <link>https://www.newscientist.com/article/2601233-this-weeks-new-questions-374/</link>
-      <guid isPermaLink="true">https://www.newscientist.com/article/2601233-this-weeks-new-questions-374/</guid>
-      <pubDate>Tue, 08 Dec 2026 17:44:09 GMT</pubDate>
+      <link>https://www.newscientist.com/article/2602788-this-weeks-new-questions-375/</link>
+      <guid isPermaLink="true">https://www.newscientist.com/article/2602788-this-weeks-new-questions-375/</guid>
+      <pubDate>Wed, 09 Dec 2026 20:01:34 GMT</pubDate>
       <category/>
       <description>Category:  | Type: Last Word</description>
     </item>
